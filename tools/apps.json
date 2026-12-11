@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "katlac",
+    "id": "6844161667",
+    "name": "Katlac",
+    "meta": "Puzzle · Dec 2026",
+    "kind": "a paper-folding puzzle game",
+    "lines": [
+      "Fold the paper, punch a square, then open it up.",
+      "The holes have to match the pattern on the target",
+      "card. 100 levels, no internet needed."
+    ],
+    "tint": [
+      "#26355a",
+      "#172138"
+    ],
+    "live": true
+  },
+  {
+    "slug": "kesitra",
+    "id": "6843682941",
+    "name": "Kesitra",
+    "meta": "Puzzle · Dec 2026",
+    "kind": "a 3D cube puzzle game",
+    "lines": [
+      "Build a hidden cube structure from its front,",
+      "side and top drawings. Match all three views",
+      "to clear the level. No internet needed."
+    ],
+    "tint": [
+      "#356850",
+      "#22463a"
+    ],
+    "live": false
+  },
+  {
+    "slug": "dateme",
+    "id": "6842953214",
+    "name": "Date Me?",
+    "meta": "Lifestyle · Dec 2026",
+    "kind": "a date-invite app",
+    "lines": [
+      "Send an invite and they pick the day, the time",
+      "and the plan. The answer comes back by message."
+    ],
+    "tint": [
+      "#d6492f",
+      "#a8301e"
+    ],
+    "live": false
+  },
+  {
+    "slug": "domino",
+    "id": "6838662154",
+    "name": "Tek Hamle: Domino",
+    "meta": "Puzzle · Nov 2026",
+    "kind": "a domino chain puzzle game",
+    "lines": [
+      "A calm domino chain puzzle. Place the",
+      "missing tiles, set their direction, then",
+      "tap the red one once."
+    ],
+    "tint": [
+      "#2b3352",
+      "#171c30"
+    ],
+    "live": true
+  },
+  {
+    "slug": "closerdeck",
+    "id": "6838254980",
+    "name": "Closer Deck",
+    "meta": "Games · Nov 2026",
+    "kind": "a question card game for couples",
+    "lines": [
+      "A 50-question card game for couples, played",
+      "on one phone. Draw a card, read it aloud,",
+      "then swipe it aside."
+    ],
+    "tint": [
+      "#6e2a40",
+      "#3f1424"
+    ],
+    "live": true
+  },
+  {
+    "slug": "keyroke",
+    "id": "6835770554",
+    "name": "Keyroke",
+    "meta": "Education · Nov 2026",
+    "kind": "an English listening app",
+    "lines": [
+      "English from the songs and scenes you love.",
+      "A clip plays and you type what you hear."
+    ],
+    "tint": [
+      "#ecd84c",
+      "#d9c12f"
+    ],
+    "live": true
+  }
+]
